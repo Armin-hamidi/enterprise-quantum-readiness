@@ -1,0 +1,31 @@
+scenario_years,asset_id,service,score,priority,urgency,transitive_consumers,readiness,action
+10,A12,TLS termination platform,100,critical,5,8,pilot,Upgrade provider and test middleboxes
+10,A13,Hardware security module,88,critical,5,24,blocked,Vendor evaluation and key lifecycle pilot
+10,A01,Internet banking edge,85,critical,5,0,pilot,Hybrid TLS pilot
+10,A02,Mobile banking gateway,85,critical,5,0,pilot,Hybrid TLS and mobile compatibility
+10,A04,Partner payment link,85,critical,5,0,blocked,Coordinate partner protocol upgrade
+10,A14,Customer records archive,77,high,5,0,blocked,Inventory and rewrap retained data
+10,A18,Secure email,74,high,5,0,unknown,Test supported recipient profiles
+10,A23,EDR cloud connector,74,high,5,0,unknown,Request vendor crypto inventory
+10,A21,Database transport,73,high,5,0,unknown,Internal service TLS pilot
+10,A05,Remote access VPN,66,high,3,0,unknown,Vendor-supported hybrid IKE
+10,A11,Internal issuing CA,64,medium,1,16,blocked,Parallel trust hierarchy and lifecycle pilot
+10,A19,External settlement gateway,64,medium,1,1,blocked,Partner change control and certificate tests
+10,A29,Public certificate service,64,medium,1,1,blocked,Track public trust ecosystem readiness
+10,A30,Fraud analytics exchange,62,medium,3,0,pilot,Hybrid TLS pilot and latency check
+10,A20,Offline root CA,60,medium,1,26,blocked,Parallel offline root and trust distribution
+10,A17,Software signing,59,medium,1,2,blocked,Verify boot and update trust compatibility
+10,A06,Branch VPN,58,medium,3,0,unknown,Staged gateway replacement
+10,A03,Payment API,57,medium,1,0,unknown,Versioned ML-DSA signature pilot
+10,A07,Identity federation,57,medium,1,0,unknown,Test metadata and signature profiles
+10,A16,Payment signing service,56,medium,1,1,unknown,Dual verification in application sandbox
+10,A22,SIEM log transport,54,medium,3,0,unknown,Validate collector interoperability
+10,A10,Endpoint management,46,medium,1,0,unknown,Test certificate and agent support
+10,A24,DLP policy integrity,42,low,1,0,unknown,Validate policy signing and updates
+10,A27,Internal SSH administration,42,low,1,0,pilot,Evaluate supported host signature options
+10,A28,Audit evidence archive,42,low,1,0,unknown,Plan evidence renewal and timestamps
+10,A08,Directory authentication,,review-symmetric,,0,unknown,Retain AES; review PKINIT separately
+10,A09,Privileged access vault,,review-symmetric,,0,unknown,Review wrapping and transport separately
+10,A15,Backup encryption,,review-symmetric,,0,unknown,Check key hierarchy and restore
+10,A25,Cloud KMS,,review-symmetric,,1,unknown,Verify provider key export and recovery
+10,A26,Cloud object archive,,review-symmetric,,0,unknown,Review key wrapping and access paths

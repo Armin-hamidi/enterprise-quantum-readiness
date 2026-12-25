@@ -1,0 +1,9 @@
+{
+  "openssl": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)",
+  "python": "3.13.5",
+  "os": "Linux",
+  "architecture": "x86_64",
+  "iterations": 20,
+  "measurement": "process wall time including startup, file I/O and key parsing; one warmup per operation; RSA keygen max 5 samples",
+  "clock_utc": "2026-12-25T19:19:44Z"
+}

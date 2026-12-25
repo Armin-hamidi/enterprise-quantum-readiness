@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this case study, please cite the repository."
+title: "Enterprise Quantum Readiness: A Financial Infrastructure Case Study"
+authors:
+  - family-names: Hamidi
+    given-names: Armin
+version: 1.0.0
+type: software
+url: "https://github.com/Armin-hamidi/enterprise-quantum-readiness"

@@ -1,0 +1,2 @@
+# Trust dependencies
+The authoritative synthetic edges are in [dependencies.csv](../inventory/dependencies.csv). Run `python scripts/analyze.py` to regenerate provider centrality, provider-first order and a Mermaid graph. Validate actual trust paths, including trust stores, renewal, revocation, key backups and public CA constraints, with each owner before planning a production change. The graph is acyclic by modeling assumption.

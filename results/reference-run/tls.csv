@@ -1,0 +1,3 @@
+group,protocol,authentication,result,negotiated_evidence
+X25519,TLSv1.3,RSA certificate,PASS,"Peer Temp Key: X25519, 253 bits"
+X25519MLKEM768,TLSv1.3,RSA certificate,PASS,Negotiated TLS1.3 group: X25519MLKEM768

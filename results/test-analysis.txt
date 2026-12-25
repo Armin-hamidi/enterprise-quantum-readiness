@@ -1,0 +1,11 @@
+test_cycle (test_analysis.AnalysisTests.test_cycle) ... ok
+test_dedup (test_analysis.AnalysisTests.test_dedup) ... ok
+test_integrity_not_hndl (test_analysis.AnalysisTests.test_integrity_not_hndl) ... ok
+test_inventory (test_analysis.AnalysisTests.test_inventory) ... ok
+test_order (test_analysis.AnalysisTests.test_order) ... ok
+test_score (test_analysis.AnalysisTests.test_score) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.001s
+
+OK

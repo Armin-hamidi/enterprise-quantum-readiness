@@ -1,0 +1,6 @@
+data_class,examples,protection_years,classification,notes
+Customer identity,KYC records,20,restricted,Illustrative confidentiality horizon
+Payment records,Transaction details,10,restricted,Retention and secrecy differ
+Audit evidence,Signed records,10,confidential,Signature validity horizon
+Session data,Transient service data,1,internal,No retention requirement assumed
+Software trust,Signed updates,10,restricted,Authenticity horizon

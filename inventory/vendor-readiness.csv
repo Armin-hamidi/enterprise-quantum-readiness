@@ -1,0 +1,31 @@
+asset_id,vendor_category,status,evidence_required,owner
+A01,Channel,pilot,Written product/version support; interoperability; lifecycle; rollback; assurance,Network security
+A02,Channel,pilot,Written product/version support; interoperability; lifecycle; rollback; assurance,Digital banking
+A03,Payments,unknown,Written product/version support; interoperability; lifecycle; rollback; assurance,Payments
+A04,Payments,blocked,Written product/version support; interoperability; lifecycle; rollback; assurance,Payments
+A05,Network,unknown,Written product/version support; interoperability; lifecycle; rollback; assurance,Network security
+A06,Network,unknown,Written product/version support; interoperability; lifecycle; rollback; assurance,Network security
+A07,Identity,unknown,Written product/version support; interoperability; lifecycle; rollback; assurance,Identity team
+A08,Identity,unknown,Written product/version support; interoperability; lifecycle; rollback; assurance,Identity team
+A09,Identity,unknown,Written product/version support; interoperability; lifecycle; rollback; assurance,IAM team
+A10,Endpoint,unknown,Written product/version support; interoperability; lifecycle; rollback; assurance,Endpoint team
+A11,Trust,blocked,Written product/version support; interoperability; lifecycle; rollback; assurance,PKI team
+A12,Trust,pilot,Written product/version support; interoperability; lifecycle; rollback; assurance,Network security
+A13,Trust,blocked,Written product/version support; interoperability; lifecycle; rollback; assurance,PKI team
+A14,Data,blocked,Written product/version support; interoperability; lifecycle; rollback; assurance,Data platform
+A15,Data,unknown,Written product/version support; interoperability; lifecycle; rollback; assurance,Infrastructure
+A16,Payments,unknown,Written product/version support; interoperability; lifecycle; rollback; assurance,Payments
+A17,Endpoint,blocked,Written product/version support; interoperability; lifecycle; rollback; assurance,DevSecOps
+A18,Collaboration,unknown,Written product/version support; interoperability; lifecycle; rollback; assurance,Messaging
+A19,Payments,blocked,Written product/version support; interoperability; lifecycle; rollback; assurance,Payments
+A20,Trust,blocked,Written product/version support; interoperability; lifecycle; rollback; assurance,PKI team
+A21,Data,unknown,Written product/version support; interoperability; lifecycle; rollback; assurance,Data platform
+A22,Security,unknown,Written product/version support; interoperability; lifecycle; rollback; assurance,SOC
+A23,Security,unknown,Written product/version support; interoperability; lifecycle; rollback; assurance,Endpoint team
+A24,Security,unknown,Written product/version support; interoperability; lifecycle; rollback; assurance,Data security
+A25,Trust,unknown,Written product/version support; interoperability; lifecycle; rollback; assurance,Cloud platform
+A26,Data,unknown,Written product/version support; interoperability; lifecycle; rollback; assurance,Cloud platform
+A27,Network,pilot,Written product/version support; interoperability; lifecycle; rollback; assurance,Infrastructure
+A28,Data,unknown,Written product/version support; interoperability; lifecycle; rollback; assurance,Compliance
+A29,Trust,blocked,Written product/version support; interoperability; lifecycle; rollback; assurance,PKI team
+A30,Data,pilot,Written product/version support; interoperability; lifecycle; rollback; assurance,Fraud team

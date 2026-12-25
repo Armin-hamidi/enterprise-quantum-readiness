@@ -1,0 +1,31 @@
+asset_id,service,owner,impact,domain,use,algorithm,function,horizon_years,exposure,migration_years,readiness,dependencies,proposed_action
+A01,Internet banking edge,Network security,5,Channel,TLS key agreement,ECDHE P-256,confidentiality,10,5,2,pilot,A11;A12,Hybrid TLS pilot
+A02,Mobile banking gateway,Digital banking,5,Channel,TLS key agreement,X25519,confidentiality,10,5,2,pilot,A11;A12,Hybrid TLS and mobile compatibility
+A03,Payment API,Payments,5,Payments,Transaction signature,RSA-2048,integrity,7,4,3,unknown,A11;A13;A16,Versioned ML-DSA signature pilot
+A04,Partner payment link,Payments,5,Payments,Mutual TLS key agreement,ECDHE P-256,confidentiality,10,5,4,blocked,A11;A12;A19,Coordinate partner protocol upgrade
+A05,Remote access VPN,Network security,4,Network,IKE key exchange,DH group 14,confidentiality,5,5,3,unknown,A11;A12,Vendor-supported hybrid IKE
+A06,Branch VPN,Network security,4,Network,IKE key exchange,ECDH P-256,confidentiality,5,3,3,unknown,A11;A12,Staged gateway replacement
+A07,Identity federation,Identity team,5,Identity,SAML signature,RSA-2048,integrity,3,4,3,unknown,A11;A13,Test metadata and signature profiles
+A08,Directory authentication,Identity team,5,Identity,Kerberos symmetric encryption,AES-256,symmetric,0,3,2,unknown,A13,Retain AES; review PKINIT separately
+A09,Privileged access vault,IAM team,5,Identity,Vault encryption,AES-256,symmetric,0,2,2,unknown,A13;A11,Review wrapping and transport separately
+A10,Endpoint management,Endpoint team,4,Endpoint,Device certificate signature,RSA-2048,integrity,4,3,3,unknown,A11;A17,Test certificate and agent support
+A11,Internal issuing CA,PKI team,5,Trust,Certificate signature,RSA-3072,integrity,15,2,4,blocked,A13;A20,Parallel trust hierarchy and lifecycle pilot
+A12,TLS termination platform,Network security,5,Trust,TLS key agreement,ECDHE P-256,confidentiality,10,5,3,pilot,A11;A13,Upgrade provider and test middleboxes
+A13,Hardware security module,PKI team,5,Trust,Key wrapping,RSA-OAEP 3072,confidentiality,15,2,4,blocked,A20,Vendor evaluation and key lifecycle pilot
+A14,Customer records archive,Data platform,5,Data,Envelope key wrapping,RSA-OAEP 3072,confidentiality,20,3,4,blocked,A13,Inventory and rewrap retained data
+A15,Backup encryption,Infrastructure,5,Data,Bulk encryption,AES-256,symmetric,0,2,2,unknown,A13,Check key hierarchy and restore
+A16,Payment signing service,Payments,5,Payments,Application signature,ECDSA P-256,integrity,7,3,3,unknown,A13;A20,Dual verification in application sandbox
+A17,Software signing,DevSecOps,5,Endpoint,Code signature,RSA-3072,integrity,10,3,4,blocked,A13;A20,Verify boot and update trust compatibility
+A18,Secure email,Messaging,4,Collaboration,S/MIME key transport,RSA-2048,confidentiality,7,4,3,unknown,A11;A13,Test supported recipient profiles
+A19,External settlement gateway,Payments,5,Payments,Partner TLS signature,RSA-2048,integrity,7,5,4,blocked,A11,Partner change control and certificate tests
+A20,Offline root CA,PKI team,5,Trust,Root certificate signature,RSA-4096,integrity,20,1,4,blocked,,Parallel offline root and trust distribution
+A21,Database transport,Data platform,5,Data,TLS key agreement,ECDHE P-256,confidentiality,10,2,3,unknown,A11;A12,Internal service TLS pilot
+A22,SIEM log transport,SOC,4,Security,TLS key agreement,ECDHE P-256,confidentiality,5,2,2,unknown,A11;A12,Validate collector interoperability
+A23,EDR cloud connector,Endpoint team,4,Security,TLS key agreement,unknown,unknown,5,4,3,unknown,A11,Request vendor crypto inventory
+A24,DLP policy integrity,Data security,4,Security,Policy signature,RSA-2048,integrity,3,2,3,unknown,A13;A17,Validate policy signing and updates
+A25,Cloud KMS,Cloud platform,5,Trust,Symmetric key wrapping,AES-256,symmetric,0,2,3,unknown,,Verify provider key export and recovery
+A26,Cloud object archive,Cloud platform,5,Data,Bulk encryption,AES-256,symmetric,0,3,2,unknown,A25,Review key wrapping and access paths
+A27,Internal SSH administration,Infrastructure,4,Network,Host authentication,Ed25519,integrity,3,2,2,pilot,A20,Evaluate supported host signature options
+A28,Audit evidence archive,Compliance,4,Data,Evidence signature,ECDSA P-256,integrity,10,2,3,unknown,A13;A20,Plan evidence renewal and timestamps
+A29,Public certificate service,PKI team,5,Trust,Certificate signature,ECDSA P-256,integrity,3,5,4,blocked,,Track public trust ecosystem readiness
+A30,Fraud analytics exchange,Fraud team,4,Data,TLS key agreement,X25519,confidentiality,7,4,2,pilot,A12;A29,Hybrid TLS pilot and latency check

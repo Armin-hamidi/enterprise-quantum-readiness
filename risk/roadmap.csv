@@ -1,0 +1,7 @@
+year,workstream,deliverable,gate
+2027,Discovery,Verified inventory and vendor plan,Owners assigned
+2028,Pilot,Hybrid TLS and signature tests,Interoperability evidence
+2029,Trust and data,Approved trust and wrapping pilots,Recovery evidence
+2030,Channels and payments,Canary rollout,Business and partner signoff
+2031,Expansion,Branch identity and endpoint coverage,Exception review
+2032,Retirement,Legacy path retirement,Residual risk approval

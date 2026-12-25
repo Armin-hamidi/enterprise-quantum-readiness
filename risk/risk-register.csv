@@ -1,0 +1,11 @@
+risk_id,asset_id,scenario,mitigation,owner,status
+R01,A14,Long-lived archive key wrapping exposed,Assess key hierarchy; test rewrap and restore,Data platform,open
+R02,A01,Recorded traffic remains sensitive,Pilot approved hybrid TLS,Network security,open
+R03,A13,HSM vendor capability unknown,Request evidence; test key lifecycle,PKI team,open
+R04,A11,Trust migration breaks clients,Parallel trust and compatibility matrix,PKI team,open
+R05,A03,Payment signature incompatibility,Versioned sandbox profile,Payments,open
+R06,A23,Unknown vendor algorithm,Request crypto inventory,Endpoint team,open
+R07,A19,Partner cannot coordinate changes,Written interoperability plan,Payments,open
+R08,A17,Update recovery trust breaks,Signed update and recovery tests,DevSecOps,open
+R09,A12,Silent policy downgrade,Require negotiated-group evidence,Network security,open
+R10,A28,Long-term evidence loses assurance,Timestamp and renewal strategy,Compliance,open

@@ -1,0 +1,7 @@
+test_id,control,criterion,evidence,status
+T01,Inventory ownership,100% scoped records,Owner signoff,proposed
+T02,Unknown crypto,Zero unassigned unknowns,Inventory review,proposed
+T03,Recovery,All critical recovery tests pass,Restore logs,proposed
+T04,Downgrade,Zero unapproved negotiations,Telemetry,proposed
+T05,Latency,p95 regression below 10%,Workload baseline,proposed
+T06,Reliability,Error increase below 0.1 percentage points,Canary metrics,proposed

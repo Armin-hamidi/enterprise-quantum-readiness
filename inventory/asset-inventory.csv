@@ -1,0 +1,31 @@
+asset_id,service,owner,domain,criticality,evidence_status
+A01,Internet banking edge,Network security,Channel,5,synthetic-assumption
+A02,Mobile banking gateway,Digital banking,Channel,5,synthetic-assumption
+A03,Payment API,Payments,Payments,5,synthetic-assumption
+A04,Partner payment link,Payments,Payments,5,synthetic-assumption
+A05,Remote access VPN,Network security,Network,4,synthetic-assumption
+A06,Branch VPN,Network security,Network,4,synthetic-assumption
+A07,Identity federation,Identity team,Identity,5,synthetic-assumption
+A08,Directory authentication,Identity team,Identity,5,synthetic-assumption
+A09,Privileged access vault,IAM team,Identity,5,synthetic-assumption
+A10,Endpoint management,Endpoint team,Endpoint,4,synthetic-assumption
+A11,Internal issuing CA,PKI team,Trust,5,synthetic-assumption
+A12,TLS termination platform,Network security,Trust,5,synthetic-assumption
+A13,Hardware security module,PKI team,Trust,5,synthetic-assumption
+A14,Customer records archive,Data platform,Data,5,synthetic-assumption
+A15,Backup encryption,Infrastructure,Data,5,synthetic-assumption
+A16,Payment signing service,Payments,Payments,5,synthetic-assumption
+A17,Software signing,DevSecOps,Endpoint,5,synthetic-assumption
+A18,Secure email,Messaging,Collaboration,4,synthetic-assumption
+A19,External settlement gateway,Payments,Payments,5,synthetic-assumption
+A20,Offline root CA,PKI team,Trust,5,synthetic-assumption
+A21,Database transport,Data platform,Data,5,synthetic-assumption
+A22,SIEM log transport,SOC,Security,4,synthetic-assumption
+A23,EDR cloud connector,Endpoint team,Security,4,synthetic-assumption
+A24,DLP policy integrity,Data security,Security,4,synthetic-assumption
+A25,Cloud KMS,Cloud platform,Trust,5,synthetic-assumption
+A26,Cloud object archive,Cloud platform,Data,5,synthetic-assumption
+A27,Internal SSH administration,Infrastructure,Network,4,synthetic-assumption
+A28,Audit evidence archive,Compliance,Data,4,synthetic-assumption
+A29,Public certificate service,PKI team,Trust,5,synthetic-assumption
+A30,Fraud analytics exchange,Fraud team,Data,4,synthetic-assumption

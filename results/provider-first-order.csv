@@ -1,0 +1,31 @@
+sequence,asset_id,service
+1,A20,Offline root CA
+2,A25,Cloud KMS
+3,A29,Public certificate service
+4,A13,Hardware security module
+5,A26,Cloud object archive
+6,A27,Internal SSH administration
+7,A08,Directory authentication
+8,A11,Internal issuing CA
+9,A14,Customer records archive
+10,A15,Backup encryption
+11,A16,Payment signing service
+12,A17,Software signing
+13,A28,Audit evidence archive
+14,A03,Payment API
+15,A07,Identity federation
+16,A09,Privileged access vault
+17,A10,Endpoint management
+18,A12,TLS termination platform
+19,A18,Secure email
+20,A19,External settlement gateway
+21,A23,EDR cloud connector
+22,A24,DLP policy integrity
+23,A01,Internet banking edge
+24,A02,Mobile banking gateway
+25,A04,Partner payment link
+26,A05,Remote access VPN
+27,A06,Branch VPN
+28,A21,Database transport
+29,A22,SIEM log transport
+30,A30,Fraud analytics exchange

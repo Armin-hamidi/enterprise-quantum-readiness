@@ -1,0 +1,8 @@
+algorithm,public_key_der_bytes,output_bytes,output_type,shared_secret_bytes,functional_check
+ML-KEM-512,822,768,KEM ciphertext,32,agreement pass
+ML-KEM-768,1206,1088,KEM ciphertext,32,agreement pass
+ML-KEM-1024,1590,1568,KEM ciphertext,32,agreement pass
+RSA-3072,422,384,signature,,valid and tamper rejection pass
+ML-DSA-44,1334,2420,signature,,valid and tamper rejection pass
+ML-DSA-65,1974,3309,signature,,valid and tamper rejection pass
+SLH-DSA-SHA2-128s,50,7856,signature,,valid and tamper rejection pass

@@ -1,0 +1,31 @@
+asset_id,service,transitive_consumers,consumer_ids
+A20,Offline root CA,26,A01;A02;A03;A04;A05;A06;A07;A08;A09;A10;A11;A12;A13;A14;A15;A16;A17;A18;A19;A21;A22;A23;A24;A27;A28;A30
+A13,Hardware security module,24,A01;A02;A03;A04;A05;A06;A07;A08;A09;A10;A11;A12;A14;A15;A16;A17;A18;A19;A21;A22;A23;A24;A28;A30
+A11,Internal issuing CA,16,A01;A02;A03;A04;A05;A06;A07;A09;A10;A12;A18;A19;A21;A22;A23;A30
+A12,TLS termination platform,8,A01;A02;A04;A05;A06;A21;A22;A30
+A17,Software signing,2,A10;A24
+A16,Payment signing service,1,A03
+A19,External settlement gateway,1,A04
+A25,Cloud KMS,1,A26
+A29,Public certificate service,1,A30
+A01,Internet banking edge,0,
+A02,Mobile banking gateway,0,
+A03,Payment API,0,
+A04,Partner payment link,0,
+A05,Remote access VPN,0,
+A06,Branch VPN,0,
+A07,Identity federation,0,
+A08,Directory authentication,0,
+A09,Privileged access vault,0,
+A10,Endpoint management,0,
+A14,Customer records archive,0,
+A15,Backup encryption,0,
+A18,Secure email,0,
+A21,Database transport,0,
+A22,SIEM log transport,0,
+A23,EDR cloud connector,0,
+A24,DLP policy integrity,0,
+A26,Cloud object archive,0,
+A27,Internal SSH administration,0,
+A28,Audit evidence archive,0,
+A30,Fraud analytics exchange,0,
